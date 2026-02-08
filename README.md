@@ -58,7 +58,7 @@ bl deploy
 
 # Or build and test locally
 docker build -t chromium-novnc .
-docker run -p 8081:8081 -p 6080:6080 chromium-novnc
+docker run --init -p 8081:8081 -p 6080:6080 chromium-novnc
 ```
 
 ## Usage
