@@ -1,0 +1,16 @@
+type = "sandbox"
+name = "chromium-novnc"
+
+[env]
+DISPLAY = ":99"
+XDG_RUNTIME_DIR = "/run/user/1000"
+VNC_PASSWORD = "blaxel"
+CHROME_DEVEL_SANDBOX = "/dev/null"
+
+[runtime]
+memory = 8192
+
+[[runtime.ports]]
+name = "novnc"
+target = 6080
+protocol = "tcp"
